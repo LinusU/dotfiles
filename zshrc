@@ -4,6 +4,9 @@
 #                                                                              #
 ################################################################################
 
+# Increase ulimit for e.g. Rust
+ulimit -n 4096
+
 # Load Brew
 eval $(/opt/homebrew/bin/brew shellenv)
 
