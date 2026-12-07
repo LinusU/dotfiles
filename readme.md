@@ -13,6 +13,6 @@ brew install bat eza fd fnm jaq macos-trash ripgrep secretive starship
 # Create the key in Secretive, then symlink the public key
 ln -s ~/Library/Containers/com.maxgoedjen.Secretive.SecretAgent/Data/PublicKeys/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.pub ~/.dotfiles/git.pub
 
-ln -s ~/.dotfiles/.zshrc ~/.zshrc
-ln -s ~/.dotfiles/.gitconfig ~/.gitconfig
+ln -s ~/.dotfiles/zshrc ~/.zshrc
+ln -s ~/.dotfiles/gitconfig ~/.gitconfig
 ```
