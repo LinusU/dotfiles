@@ -21,12 +21,32 @@ eval "$(fnm env)"
 
 ################################################################################
 #                                                                              #
-#  emoji_bump                                                                  #
+#  Functions                                                                   #
 #                                                                              #
 ################################################################################
 
 function emoji_bump {
   npm version "$1" -m '🚢 %s'
+}
+
+function back-to-main {
+  local branch
+  branch=$(git branch --show-current) || return
+
+  if [[ -z "$branch" ]]; then
+    echo "Not currently on a branch"
+    return 1
+  fi
+
+  if [[ "$branch" == "main" ]]; then
+    echo "Already on main"
+    git pull
+    return
+  fi
+
+  git checkout main &&
+    git pull &&
+    git branch -d "$branch"
 }
 
 ################################################################################
