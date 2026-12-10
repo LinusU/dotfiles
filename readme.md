@@ -12,8 +12,8 @@ git clone git@github.com:LinusU/dotfiles.git ~/.dotfiles
 brew install bat eza fd fnm jaq macos-trash ripgrep starship
 brew install --cask 1password secretive
 
-# Create the key in Secretive, then symlink the public key
-ln -s ~/Library/Containers/com.maxgoedjen.Secretive.SecretAgent/Data/PublicKeys/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.pub ~/.dotfiles/git.pub
+# Create the key in Secretive, then copy the public key
+cp ~/Library/Containers/com.maxgoedjen.Secretive.SecretAgent/Data/PublicKeys/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.pub ~/.dotfiles/git.pub
 
 # Login in 1Password, then setup the SSH config
 ln -s ~/.dotfiles/sshconfig ~/.ssh/config
